@@ -18,5 +18,12 @@
             </div>
             <button class="btn" type="submit">Sign in</button>
         </form>
+        <p class="demo-note">
+            <strong>Demo accounts</strong><br>
+            sara@example.test (admin)<br>
+            omar@example.test (author)<br>
+            hana@example.test (author)<br>
+            Password: <span class="pw">password</span>
+        </p>
     </div>
 @endsection
