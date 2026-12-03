@@ -1,0 +1,1 @@
+window.addEventListener(`load`,()=>{let e=document.querySelector(`[data-cited="true"]`);e&&e.scrollIntoView({block:`center`})});
